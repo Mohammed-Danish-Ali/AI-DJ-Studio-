@@ -1,0 +1,6 @@
+{
+  "name": "AI DJ Studio",
+  "description": "Collaborative live queue curation, harmonic acoustic matching, sentiment-aware AI DJ transitions, and Soundclash lounge studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
